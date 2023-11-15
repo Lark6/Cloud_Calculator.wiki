@@ -11,7 +11,7 @@
 5. 예외 처리와 결과 값을 클라이언트에서 서버로 보내듯이 같이 특정한 프로토콜을 정의 하여 처리
 
 ## 구조도
-
+https://github.com/Lark6/Cloud_Calculator/blob/master/%EA%B5%AC%EC%A1%B0%EB%8F%84.drawio
 
 
 ## Protocol
