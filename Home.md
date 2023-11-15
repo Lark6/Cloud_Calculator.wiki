@@ -12,7 +12,7 @@
 
 ## 구조도
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/2b3758f0-4133-4d84-b311-57f60a734bc3/1b62dab9-959d-40a2-9144-e4a72d44d7a7/Untitled.png)
+
 
 ## Protocol
 
