@@ -1,5 +1,3 @@
-# Cloud Calculator
-
 ## 개요
 
 프로토콜에 관한 이해를 바탕으로 자바의 소켓통신 API를 사용해서 클라이언트 서버 간의 통신을 이해하는 학습
@@ -13,6 +11,8 @@
 5. 예외 처리와 결과 값을 클라이언트에서 서버로 보내듯이 같이 특정한 프로토콜을 정의 하여 처리
 
 ## 구조도
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/2b3758f0-4133-4d84-b311-57f60a734bc3/1b62dab9-959d-40a2-9144-e4a72d44d7a7/Untitled.png)
 
 ## Protocol
 
@@ -31,3 +31,5 @@
 103 : 계산에 필요한 요소가 많음
 
 104 : 계산에 필요한 요소가 적음
+
+## Index
